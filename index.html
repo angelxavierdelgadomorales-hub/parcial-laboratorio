@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Promedio de Notas IMB-PC</title>
+    <link rel="stylesheet" href="../Style/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Promedio de Notas IMB-PC</h1>
+    </header>
+
+    <main>
+        <section class="formulario">
+            <form id="formNotas">
+                <label>Primer Bimestre:&nbsp;</label>
+                <input type="number" id="nota1">
+
+                <label>Segundo Bimestre:&nbsp;</label>
+                <input type="number" id="nota2">
+
+                <label>Tercer Bimestre:&nbsp;</label>
+                <input type="number" id="nota3">
+
+                <label>Cuarto Bimestre:&nbsp;</label>
+                <input type="number" id="nota4">
+
+                <button type="submit">☑️ Calcular Promedio</button>
+            </form>
+        </section>
+
+        <section class="resultado">
+            <h2>Resultado:</h2>
+            <p id="promedio"></p>
+            <p id="status"></p>
+        </section>
+    </main>
+
+    <script src="../Script/logic.js"></script>
+</body>
+</html>
